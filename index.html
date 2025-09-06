@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- font awesome  -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <!-- noto  serif bangla font  -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Serif+Bengali:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- daisyUI  -->
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/daisyui@5"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <title>BBC Bangla</title>
+
+    <style>
+      .bangla {
+        font-family: "Noto Serif Bengali", serif;
+      }
+    </style>
+  </head>
+  <body class="bangla">
+    <header class="border-b border-gray-200">
+      <div class="bg-red-600 py-4">
+        <div class="max-w-7xl mx-auto">
+          <img class="invert" src="./assets/logo.svg" alt="" />
+        </div>
+      </div>
+      <nav class="max-w-7xl mx-auto py-4 font-semibold">
+        <ul id="navContainer" class="flex gap-10"></ul>
+      </nav>
+    </header>
+
+    <main class="max-w-7xl mx-auto py-4">
+      <div id="mainCotainer" class="grid grid-cols-4 gap-5">
+        
+      </div>
+    </main>
+    <script src="./app.js"></script>
+  </body>
+</html>
